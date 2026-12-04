@@ -49,8 +49,8 @@ importers:
         specifier: 0.8.1
         version: 0.8.1(prettier@3.10.2)
       proto-tailwindcss-clrs:
-        specifier: 0.0.590
-        version: 0.0.590
+        specifier: 0.0.591
+        version: 0.0.591
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5
@@ -552,11 +552,11 @@ packages:
     resolution: {integrity: sha512-iKnFXr7NkdZAIHiIWE+BX5ULi/ucVFYWD6TbAV+rZctiRTY2PL6tsIKhoIOaoskiWAkgu+VsbXgUVDNLHf+InQ==}
     engines: {node: '>= 8.0.0'}
 
-  '@rollup/pluginutils@5.5.1':
-    resolution: {integrity: sha512-P9ZvnfouRu4MSC+ilERaw6FmZs8zqKhpHxEs4aGDGWQAMzQGXnhvCSvoNwokfNvdt7t3Y5Y4p6gStQgezeIqug==}
+  '@rollup/pluginutils@5.6.0':
+    resolution: {integrity: sha512-sHGIxCuydUbd2Rr3eg5TQqXSIA5Gi7esaC0T+v1Wr4n2jbJMXb9r133pRajV+5HM3dgr0bJIQQPO6ZxXabFTYQ==}
     engines: {node: '>=14.0.0'}
     peerDependencies:
-      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
+      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
     peerDependenciesMeta:
       rollup:
         optional: true
@@ -732,8 +732,8 @@ packages:
   domutils@3.2.2:
     resolution: {integrity: sha512-6kZKyUajlDuqlHKVX1w7gyslj9MPIXzIFiz/rGu35uC1wMi+kMhQwGhl4lt9unC9Vb9INnY9Z3/ZA3+FhASLaw==}
 
-  electron-to-chromium@1.5.497:
-    resolution: {integrity: sha512-6AOdatCqk0KqRbYrO2+ZfyE6I4ukT07lGc0uXBPapvIg4vZ00hg+8kdO19nL7PVfS2pQBTb9yzdt1efkz02vvw==}
+  electron-to-chromium@1.5.499:
+    resolution: {integrity: sha512-KL/e9LV9Mob963lR3AGbdrOT5YhPpCLu/0cnZe0MQrFxo7mwOyLxNab48rqRNxSF9U4UAZnz/uzlhwP8dGGv7g==}
 
   emoji-regex@10.6.0:
     resolution: {integrity: sha512-toUI84YS5YmxW219erniWD0CIVOo46xGKColeNQRgOzDorgBi1v4D71/OFzgD9GO2UGKIv1C3Sp8DAn0+j5w7A==}
@@ -1047,8 +1047,8 @@ packages:
     engines: {node: '>=14'}
     hasBin: true
 
-  proto-tailwindcss-clrs@0.0.590:
-    resolution: {integrity: sha512-m/DZzcPkQiUDgLZfvdBgqc6DHNDjFAfYhAKpdIr9d+GXBNlrdRXNvRUDKuIFPLuLoPB30b95DbdrI2IHm7JfdQ==}
+  proto-tailwindcss-clrs@0.0.591:
+    resolution: {integrity: sha512-WabFx4poWOEPX+kh2zFcqtktRqeZgEPZwJXD8njFJiWVnyi4OtN6YRm+VnE/pCk2kCe7SiBpjEmnFIeqLe6RBw==}
     engines: {node: '>=18'}
 
   quansync@1.0.0:
@@ -1626,7 +1626,7 @@ snapshots:
       '@babel/plugin-transform-react-jsx': 7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(supports-color@11.0.0)
       '@babel/plugin-transform-react-jsx-development': 7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(supports-color@11.0.0)
       '@prefresh/vite': 2.4.12(preact@11.2.0)(supports-color@11.0.0)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1))
-      '@rollup/pluginutils': 5.5.1
+      '@rollup/pluginutils': 5.6.0
       babel-plugin-transform-hook-names: 1.0.2(@babel/core@7.29.17(supports-color@11.0.0))
       debug: 4.4.3(supports-color@11.0.0)
       magic-string: 0.30.21
@@ -1729,7 +1729,7 @@ snapshots:
       estree-walker: 2.0.2
       picomatch: 2.3.2
 
-  '@rollup/pluginutils@5.5.1':
+  '@rollup/pluginutils@5.6.0':
     dependencies:
       '@types/estree': 1.0.11
       estree-walker: 2.0.2
@@ -1770,7 +1770,7 @@ snapshots:
     dependencies:
       baseline-browser-mapping: 2.11.41
       caniuse-lite: 1.0.30001829
-      electron-to-chromium: 1.5.497
+      electron-to-chromium: 1.5.499
       node-releases: 2.0.67
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
@@ -1951,7 +1951,7 @@ snapshots:
       domelementtype: 2.3.0
       domhandler: 5.0.3
 
-  electron-to-chromium@1.5.497: {}
+  electron-to-chromium@1.5.499: {}
 
   emoji-regex@10.6.0: {}
 
@@ -2123,7 +2123,7 @@ snapshots:
 
   prettier@3.10.2: {}
 
-  proto-tailwindcss-clrs@0.0.590: {}
+  proto-tailwindcss-clrs@0.0.591: {}
 
   quansync@1.0.0: {}
 
