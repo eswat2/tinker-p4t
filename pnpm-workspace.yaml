@@ -8,4 +8,6 @@ allowBuilds:
   'proto-tailwindcss-clrs': true
 
 minimumReleaseAgeExclude:
+  - '@preact/signals-core@1.15.0'
+  - '@preact/signals@2.12.0'
   - proto-tailwindcss-clrs@0.0.593
