@@ -32,16 +32,16 @@
     "bumpp": "12.3.0",
     "concurrently": "10.1.0",
     "cspell": "10.7.0",
-    "magic-string": "1.4.5",
+    "magic-string": "1.5.0",
     "only-allow": "1.2.2",
     "pettier": "1.1.0",
     "postcss": "8.5.35",
     "prettier": "3.10.3",
     "prettier-plugin-tailwindcss": "0.8.1",
-    "proto-tailwindcss-clrs": "0.0.595",
+    "proto-tailwindcss-clrs": "0.0.596",
     "tailwindcss": "4.3.5",
     "typescript": "5.9.3",
-    "vite": "8.4.3",
+    "vite": "8.4.4",
     "yoctocolors": "2.2.0"
   }
 }
