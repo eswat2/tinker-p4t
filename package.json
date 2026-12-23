@@ -32,7 +32,7 @@
     "bumpp": "12.3.0",
     "concurrently": "10.1.0",
     "cspell": "10.7.0",
-    "magic-string": "1.5.2",
+    "magic-string": "1.5.3",
     "only-allow": "1.2.2",
     "pettier": "1.1.0",
     "postcss": "8.5.35",
